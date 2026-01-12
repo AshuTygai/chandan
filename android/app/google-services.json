@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1042902105872",
+    "project_id": "englishchandan-af37b",
+    "storage_bucket": "englishchandan-af37b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042902105872:android:a611cc6e988a2de0e26f95",
+        "android_client_info": {
+          "package_name": "com.ashutyagi.english_with_chadan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJ17IeYt0b-09WiYg4EnXRauD4Ofm84bM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042902105872:android:bb64964cabf721d0e26f95",
+        "android_client_info": {
+          "package_name": "com.example.english_with_chadan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJ17IeYt0b-09WiYg4EnXRauD4Ofm84bM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
